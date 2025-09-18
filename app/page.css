@@ -1,0 +1,310 @@
+.page-body {
+    /* Layout Properties */
+    top: 0px;
+    left: 0px;
+    width: 1600px;
+    height: 100%;
+    /* UI Properties */
+    background: #F6F7F8 0% 0% no-repeat padding-box;
+    opacity: 1;
+}
+
+.page-header {
+    /* Layout Properties */
+    margin-top: 18px;
+    margin-bottom: 18px;
+    margin-left: 18px;
+    margin-right: 18px;
+    width: 1564px;
+    height: 72px;
+    /* UI Properties */
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 70px;
+    opacity: 1;
+}
+
+.header-container {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 32px;
+    padding-right: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    /* Layout Properties */
+    width: 211px;
+    height: 100%;
+}
+
+.header-nav {
+    /* Layout Properties */
+    width: 766px;
+    height: 100%;
+    padding: 1px 40px 1px 40px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-profile {
+    /* Layout Properties */
+    width: 367px;
+    height: 100%;
+    /* UI Properties */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-image {
+    /* Layout Properties */
+    top: 30px;
+    left: 50px;
+    width: 211px;
+    height: 48px;
+    /* UI Properties */
+    background: transparent url('/TestLogo.svg') 0% 0% no-repeat padding-box;
+    opacity: 1;
+}
+
+.nav-button-inactive {
+    width: 122px;
+    height: 41px;
+    /* UI Properties */
+
+    align-items: center;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 0px;
+    border-radius: 41px;
+    opacity: 1;
+}
+
+.nav-button-active {
+    width: 122px;
+    height: 41px;
+    /* UI Properties */
+
+    align-items: center;
+    background: #01F0D0 0% 0% no-repeat padding-box;
+    border-radius: 41px;
+    opacity: 1;
+}
+
+.nav-button-content {
+    /* Layout Properties */
+    padding: 0px 16px;
+    height: 19px;
+
+    /* UI Properties */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.profile-text {
+    /* Layout Properties */
+    width: 129px;
+    height: 44px;
+    /* UI Properties */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid #E0E0E0;
+}
+
+.page-content {
+    /* Layout Properties */
+    margin: 18px;
+    width: 1564px;
+    /* UI Properties */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.patients-container {
+    left: 18px;
+    width: 367px;
+    height: 1054px;
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+}
+
+.patients-header {
+    /* Layout Properties */
+    margin: 20px;
+    /* UI Properties */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.patients-title {
+    height: 33px;
+    display: flex;
+    align-items: center;
+}
+
+.patients-list {
+    /* Layout Properties */
+    /* margin: 20px 0px 20px 20px; */
+    height: 941px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow: auto;
+}
+
+.patient-card {
+    margin: 0px 30px 0px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.patient-list-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    gap: 12px;
+}
+
+.patient-list-item-selected {
+    background: #D8FCF7 0% 0% no-repeat padding-box;
+}
+
+.patient-list-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.patients-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.patients-list::-webkit-scrollbar-track {
+    background-color: #E3E4E6;
+    border-radius: 3px;
+    /* Customize track color */
+}
+
+.patients-list::-webkit-scrollbar-thumb {
+    background: #072635;
+    border-radius: 3px;
+}
+
+.more-horizontal-button {
+    width: 18px;
+    /* UI Properties */
+    background: #FFFFFF;
+    border: 0px;
+    cursor: pointer;
+}
+
+.diagnosis-history-container {
+    /* Layout Properties */
+    width: 766px;
+    height: 673px;
+    /* UI Properties */
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+
+    >div {
+        margin: 20px;
+        border-radius: 12px;
+    }
+}
+
+.diagnosis-history-blood-pressure {
+    width: 726px;
+    height: 298px;
+
+    background: #F4F0FE 0% 0% no-repeat padding-box;
+}
+
+.diagnosis-history-more-info-container {
+    display: flex;
+    gap: 21px;
+
+    >div {
+        width: 228px;
+        height: 242px;
+        border-radius: 12px;
+    }
+}
+
+.diagnosis-history-title {
+    padding-bottom: 20px;
+}
+
+.diagnosis-history-respiratory-rate {
+    background: #E0F3FA 0% 0% no-repeat padding-box;
+}
+
+.diagnosis-history-temperature {
+    background: #FFE6E9 0% 0% no-repeat padding-box;
+}
+
+.diagnosis-history-heart-rate {
+    background: #FFE6F1 0% 0% no-repeat padding-box;
+}
+
+.diagnostic-list-container {
+    /* Layout Properties */
+    width: 766px;
+    height: 349px;
+    /* UI Properties */
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+}
+
+.patient-details-container {
+    /* Layout Properties */
+    width: 766px;
+    /* UI Properties */
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.patient-information-container {
+    /* Layout Properties */
+    width: 367px;
+    height: 740px;
+    /* UI Properties */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 16px;
+    opacity: 1;
+
+    >div {
+        margin: 32px;
+    }
+}
+
+.patient-information-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
